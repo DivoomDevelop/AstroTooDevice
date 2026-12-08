@@ -94,6 +94,8 @@ Add new C/C++ source files to `app_sources.txt`. Keep shared interfaces compatib
 
 ## Flash the Device
 
+Use the [Divoom AstroToo Open Source Programming Cable](https://divoom.com/products/divoom-astrotoo-open-source-programming-cable) to connect the device to your computer for flashing.
+
 1. Build release or debug firmware.
 2. On Windows, download and extract [PhoenixSuit](tools/phoenSuit.zip).
 3. Open PhoenixSuit and select `out/rtos_freertos_f101s3_uart0_480Mmmc.img`.
