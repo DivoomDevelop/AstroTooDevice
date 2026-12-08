@@ -103,6 +103,14 @@ Use the [Divoom AstroToo Open Source Programming Cable](https://divoom.com/produ
 
 **Flashing a complete image may overwrite user data.** Use partition packages only through the device's supported upgrade procedure. Check startup, display, networking, and flash-mode recovery on a development device before deploying modified firmware.
 
+### Restore Factory Firmware
+
+Use a Divoom factory recovery package to return an AstroToo F101S3 device to its original product firmware.
+
+1. Extract the Divoom-supplied `V530078_SVN44983.zip` factory package.
+2. On Windows, open PhoenixSuit and select the extracted `rtos_freertos_f101s3_uart0_480Mmmc.img`.
+3. Connect the AstroToo programming cable, put the device in flash mode, and flash the image. When flashing is complete, check that the device starts normally.
+
 ## Feature Limitations
 
 - OSS cloud photo/video transfer is disabled because its API keys cannot be publicly redistributed. **When the device and app are not on the same LAN, cloud delivery of photos and videos is unavailable.**
